@@ -4,7 +4,7 @@ import lombok.Data;
 
 @Data
 public class AppointmentRequest {
-    private Long doctorId;
-    private Long patientId;
+    private Integer doctorId;
+    private Integer patientId;
     private String appointmentTime;
 }
