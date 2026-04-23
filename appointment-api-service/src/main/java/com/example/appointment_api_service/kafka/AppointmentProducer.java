@@ -15,6 +15,6 @@ public class AppointmentProducer {
     private static final String TOPIC = "appointments";
 
     public void send(AppointmentRequest request) {
-        kafkaTemplate.send(TOPIC, request);
+        kafkaTemplate.send(TOPIC, String.valueOf(request.getDoctorId()), request);
     }
 }
